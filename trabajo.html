@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabajo | ONG Runa Runa</title>
+    <!-- CSS Global (Navbar, Footer, etc.) -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- CSS exclusivo para esta página -->
+    <link rel="stylesheet" href="css/trabajo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-page="trabajo">
+
+    <header class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <img src="imagenes/logo.png" alt="Logo RUNA2" class="logo-img">
+                <span class="logo-text">ONG Runa Runa</span>
+            </a>
+        </div>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html" class="nav-item" data-nav="inicio">Inicio</a>
+            <a href="trabajo.html" class="nav-item" data-nav="trabajo">Nuestro trabajo</a>
+            <a href="nosotros.html" class="nav-item" data-nav="nosotros">Nosotros</a>
+            <a href="contactos.html" class="nav-item" data-nav="contactos">Contactos</a>
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </header>
+    
+    <main class="trabajo-main">
+        <!-- primera sección: Bloque destacado centrado -->
+        <section class="apple-carousel-section" aria-label="Nuestros proyectos">
+            
+            <!-- Título principal -->
+            <div class="carousel-header">
+                <h1 class="carousel-title">Nuestro trabajo en acción.</h1>
+            </div>
+
+            <!-- Carrusel horizontal -->
+            <div class="carousel-track" id="trabajoTrack">
+                
+                <!-- Tarjeta 1 -->
+                <article class="carousel-card">
+                    <div class="card-image-box">
+                        <img src="imagenes/fondo_index1.jpg" alt="Proyecto 1" loading="lazy">
+                    </div>
+                    <p class="card-caption">
+                        <strong class="caption-highlight">Agricultura sostenible.</strong> Capacitamos a comunidades locales en técnicas agroecológicas que protegen la tierra y mejoran la cosecha.
+                    </p>
+                </article>
+
+                <!-- Tarjeta 2 -->
+                <article class="carousel-card">
+                    <div class="card-image-box">
+                        <img src="imagenes/fondo_index2.jpg" alt="Proyecto 2" loading="lazy">
+                    </div>
+                    <p class="card-caption">
+                        <strong class="caption-highlight">Defensa de derechos.</strong> Acompañamiento legal y talleres comunitarios para fortalecer la participación ciudadana en San Jerónimo.
+                    </p>
+                </article>
+
+                <!-- Tarjeta 3 -->
+                <article class="carousel-card">
+                    <div class="card-image-box">
+                        <img src="imagenes/fondo_index1.jpg" alt="Proyecto 3" loading="lazy">
+                    </div>
+                    <p class="card-caption">
+                        <strong class="caption-highlight">Educación ambiental.</strong> Programas prácticos con jóvenes y familias para el cuidado del agua y los ecosistemas altoandinos.
+                    </p>
+                </article>
+
+                <!-- Tarjeta 4 -->
+                <article class="carousel-card">
+                    <div class="card-image-box">
+                        <img src="imagenes/fondo_index2.jpg" alt="Proyecto 4" loading="lazy">
+                    </div>
+                    <p class="card-caption">
+                        <strong class="caption-highlight">Desarrollo comunitario.</strong> Impulsamos redes de comercio justo para que los productores reciban un valor digno por su trabajo.
+                    </p>
+                </article>
+
+            </div>
+
+            <!-- Botones < y > abajo a la derecha -->
+            <div class="carousel-controls-wrapper">
+                <div class="carousel-controls">
+                    <button type="button" class="carousel-btn" id="btnPrev" aria-label="Anterior" disabled>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    <button type="button" class="carousel-btn" id="btnNext" aria-label="Siguiente">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Segunda sección: Bloque destacado centrado -->
+        <section class="must-haves-section" aria-label="Enfoque principal">
+            <div class="must-haves-container">
+                <p class="must-haves-eyebrow">Todo en un mismo lugar</p>
+                <h2 class="must-haves-heading">
+                    Lo esencial de nuestro trabajo.<br>
+                    Siempre cerca de ti.
+                </h2>
+
+                <div class="must-haves-media">
+                    <img src="imagenes/fondo_index1.jpg" alt="Vista destacada de nuestro trabajo" loading="lazy">
+                </div>
+
+                <p class="must-haves-description">
+                    Cada iniciativa de la ONG Runa Runa reúne acompañamiento directo, sostenibilidad ambiental y fortalecimiento comunitario para generar cambios reales. Trabajamos con procesos claros, cercanía en campo y herramientas prácticas pensadas para el día a día de las familias y comunidades.
+                </p>
+            </div>
+        </section>
+
+
+    </main>
+
+    <!-- JS Global -->
+    <script src="script.js"></script>
+    <!-- JS exclusivo para esta página -->
+    <script src="js/trabajo.js"></script>
+</body>
+</html>

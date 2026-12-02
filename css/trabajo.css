@@ -1,0 +1,292 @@
+/* Anula el fondo negro global únicamente dentro de esta sección */
+.trabajo-main {
+  background-color: #ffffff !important;
+  color: #1d1d1f;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  padding: 110px 0 80px; /* 110px arriba por si tu navbar es fija (fixed) */
+  width: 100%;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+.trabajo-main *,
+.trabajo-main *::before,
+.trabajo-main *::after {
+  box-sizing: border-box;
+}
+
+/* Alineación lateral idéntica para título, inicio de tarjetas y botones */
+.trabajo-main .carousel-header,
+.trabajo-main .carousel-controls-wrapper {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 32px;
+  padding-right: 32px;
+}
+
+.trabajo-main .carousel-header {
+  margin-bottom: 40px;
+}
+
+.trabajo-main .carousel-title {
+  font-size: clamp(2rem, 3.8vw, 3.1rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #1d1d1f;
+  margin: 0;
+  line-height: 1.12;
+}
+
+/* Pista horizontal (evita que se apilen en vertical) */
+.trabajo-main .carousel-track {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: stretch;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  /* Alinea la primera tarjeta con el título y deja que la última se asome a la derecha */
+  padding-left: max(32px, calc((100vw - 1200px) / 2 + 32px));
+  padding-right: max(32px, calc((100vw - 1200px) / 2 + 32px));
+  padding-bottom: 8px;
+  
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.trabajo-main .carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+/* TODAS LAS TARJETAS CON EL MISMO TAMAÑO EXACTO */
+.trabajo-main .carousel-card {
+  flex: 0 0 480px; /* Ancho fijo idéntico en escritorio */
+  width: 480px;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  background: transparent;
+}
+
+/* Caja con tamaño uniforme para todas las tarjetas */
+.trabajo-main .card-image-box {
+  width: 100%;
+  height: 360px;
+  border-radius: 26px;
+  overflow: hidden;
+  background-color: var(--fondo-tarjeta-img); /* Rellena los espacios vacíos si la foto es vertical u horizontal */
+  margin-bottom: 18px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Caja con tamaño uniforme para todas las tarjetas */
+.trabajo-main .card-image-box {
+  width: 100%;
+  height: 360px;
+  border-radius: 26px;
+  overflow: hidden;
+  background-color: var(--fondo-tarjeta-img); /* Rellena los espacios vacíos si la foto es vertical u horizontal */
+  margin-bottom: 18px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.trabajo-main .carousel-card:hover .card-image-box img {
+  transform: scale(1.02);
+}
+
+/* 3. Fondo de la segunda sección (bloque centrado) */
+.trabajo-main .must-haves-section {
+  background-color: var(--fondo-destacado);
+  padding: 96px 24px 80px;
+}
+
+/* Texto inferior */
+.trabajo-main .card-caption {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: #6e6e73;
+  margin: 0;
+  padding-right: 12px;
+}
+
+.trabajo-main .caption-highlight {
+  color: #1d1d1f;
+  font-weight: 600;
+}
+
+/* Botones circulares abajo a la derecha */
+.trabajo-main .carousel-controls-wrapper {
+  margin-top: 28px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.trabajo-main .carousel-controls {
+  display: flex;
+  gap: 14px;
+}
+
+/* 2. Botones circulares del carrusel (un tono más oscuro para destacar sobre el gris) */
+.trabajo-main .carousel-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: none;
+  background-color: #e2e2e7;
+  color: var(--texto-principal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, opacity 0.2s ease, transform 0.15s ease;
+}
+
+.trabajo-main .carousel-btn:hover:not(:disabled) {
+  background-color: #dcdce2;
+}
+
+.trabajo-main .carousel-btn:active:not(:disabled) {
+  transform: scale(0.94);
+}
+
+.trabajo-main .carousel-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+/* Adaptación uniforme para tablets y celulares */
+@media (max-width: 768px) {
+  .trabajo-main {
+    padding: 95px 0 60px;
+  }
+  .trabajo-main .carousel-header,
+  .trabajo-main .carousel-controls-wrapper {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .trabajo-main .carousel-track {
+    padding-left: 20px;
+    padding-right: 20px;
+    gap: 16px;
+  }
+  .trabajo-main .carousel-card {
+    flex: 0 0 82vw;
+    width: 82vw;
+  }
+  .trabajo-main .card-image-box {
+    height: 240px;
+    border-radius: 20px;
+  }
+}
+
+
+
+
+
+
+/* =================================================================
+   SEGUNDA SECCIÓN: BLOQUE DESTACADO CENTRADO
+   ================================================================= */
+.trabajo-main .must-haves-section {
+  background-color: #ffffff;
+  padding: 96px 24px 40px;
+}
+
+.trabajo-main .must-haves-container {
+  max-width: 980px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.trabajo-main .must-haves-eyebrow {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1d1d1f;
+  margin: 0 0 10px;
+  letter-spacing: -0.01em;
+}
+
+.trabajo-main .must-haves-heading {
+  font-size: clamp(2.1rem, 4.5vw, 3.5rem);
+  font-weight: 700;
+  color: #1d1d1f;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin: 0 0 44px;
+}
+
+.trabajo-main .must-haves-media {
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto 36px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.trabajo-main .must-haves-media img {
+  width: 100%;
+  height: auto;
+  max-height: 460px;
+  object-fit: contain;
+  display: block;
+}
+
+.trabajo-main .must-haves-description {
+  max-width: 660px;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #6e6e73;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .trabajo-main .must-haves-section {
+    padding: 72px 20px 24px;
+  }
+
+  .trabajo-main .must-haves-heading {
+    margin-bottom: 32px;
+  }
+
+  .trabajo-main .must-haves-media {
+    max-width: 100%;
+    margin-bottom: 28px;
+  }
+
+  .trabajo-main .must-haves-media img {
+    max-height: 320px;
+  }
+}
+
+/* =================================================================
+   VARIABLES DE COLOR (Edita aquí para cambiar los fondos en el futuro)
+   ================================================================= */
+.trabajo-main {
+  --fondo-pagina: #f5f5f7;          /* Gris claro estilo Apple */
+  --fondo-carrusel: transparent;    /* Hereda el gris claro de la página */
+  --fondo-destacado: #f5f5f7;       /* Puedes cambiarlo a #ffffff o #ebebf0 cuando quieras */
+  --fondo-tarjeta-img: #ffffff;     /* Fondo detrás de cada imagen del carrusel */
+  --texto-principal: #1d1d1f;
+  --texto-secundario: #6e6e73;
+
+  background-color: var(--fondo-pagina) !important;
+  color: var(--texto-principal);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  padding: 110px 0 80px;
+  width: 100%;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}

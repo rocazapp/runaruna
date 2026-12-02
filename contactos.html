@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos | RUNA2</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-page="contactos">
+
+    <!-- =================================================================
+         MENÚ DE NAVEGACIÓN (ENLACES A PÁGINAS INDEPENDIENTES)
+         ================================================================= -->
+    <header class="navbar">
+<!-- Contenedor del logotipo en la barra de navegación -->
+        <div class="logo">
+            <!-- Cambiado a href="index.html" para volver siempre a la página principal al hacer clic -->
+            <a href="index.html">
+                <!-- Imagen del logotipo desde la carpeta de imágenes -->
+                <img src="imagenes/logo.png" alt="Logo RUNA2" class="logo-img">
+                <!-- Nombre visible junto al logo -->
+                <span class="logo-text">ONG Runa Runa</span>
+            </a>
+
+            <!-- =========================================================
+                 [ZONA PARA AUMENTAR EN EL FUTURO]
+                 Si en el futuro deseas agregar un subtítulo o insignia junto al logo,
+                 colócalo aquí dentro de <div class="logo">.
+                 ========================================================= -->
+        </div>
+
+        <nav class="nav-links" id="navLinks">
+            <!-- IMPORTANTE: Sin símbolo #, apuntando directo a cada archivo .html -->
+            <a href="index.html" class="nav-item" data-nav="inicio">Inicio</a>
+            <a href="trabajo.html" class="nav-item" data-nav="trabajo">Nuestro trabajo</a>
+            <a href="nosotros.html" class="nav-item" data-nav="nosotros">Nosotros</a>
+            <a href="contactos.html" class="nav-item" data-nav="contactos">Contactos</a>
+
+            <!-- =========================================================
+                 [ZONA PARA AUMENTAR EN EL FUTURO]
+                 Para agregar una nueva página independiente:
+                 <a href="nombre-pagina.html" class="nav-item" data-nav="nombre-pagina">Nombre</a>
+                 ========================================================= -->
+        </nav>
+
+        <!-- Botón de menú para celulares -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </header>
+
+  <!-- CONTENIDO -->
+        <main>
+            <section class="bloque-contacto">
+            <h1>Contactar</h1>
+            <p class="intro">Estamos en Cusco. Escríbenos o visítanos, será un gusto atenderte.</p>
+
+            <div class="contacto-grid">
+                <!-- Información de contacto -->
+                <div class="info-contacto">
+
+                <!-- Dirección -->
+                <div class="item-contacto">
+                    <div class="icono">
+                    <!-- Icono ubicación -->
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                    </svg>
+                    </div>
+                    <div>
+                    <h3>Dirección</h3>
+                    <p>Av. 5 Larapa G-4-1-2 Torre del Sol, 201<br>San Jerónimo, Cusco, Perú 08000</p>
+                    </div>
+                </div>
+
+                <!-- Teléfono -->
+                <div class="item-contacto">
+                    <div class="icono">
+                    <!-- Icono teléfono -->
+                        <div class="icono">
+                            <img src="imagenes/celular.png" alt="Logo WhatsApp" class="img-whatsapp">
+                        </div>
+                    </div>
+                    <div>
+                    <h3>celular</h3>
+                    <a href="tel:+51945430105">945 430 105</a>
+                    </div>
+                </div>
+
+                <!-- WhatsApp -->
+                <div class="item-contacto">
+                    <!-- Enlace que abre WhatsApp al hacer clic en el logo o en el número -->
+                    <a href="https://wa.me/51945430105" target="_blank" rel="noopener" class="enlace-whatsapp">
+                        <!-- Contenedor del logo de WhatsApp (revisa que el nombre de la carpeta sea 'imagenes' o 'imágenes') -->
+                        <div class="icono">
+                            <img src="imagenes/whatsapp.png" alt="Logo WhatsApp" class="img-whatsapp">
+                        </div>
+
+                        <!-- Texto de WhatsApp -->
+                        <div>
+                            <h3>WhatsApp</h3>
+                            <span>945 430 105</span>
+                        </div>
+                    </a>
+
+                    <!-- =========================================================
+                        [ZONA PARA AUMENTAR EN EL FUTURO]
+                        Aquí puedes agregar por ejemplo un mensaje predeterminado en el enlace:
+                        https://wa.me/51945430105?text=Hola%20ONG%20Runa%20Runa
+                        o un horario de atención debajo.
+                        ========================================================= -->
+                </div>
+
+                <!-- Email -->
+                <div class="item-contacto">
+                    <div class="icono">
+                    <!-- Icono email -->
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                    </svg>
+                    </div>
+                    <div>
+                    <h3>Email</h3>
+                    <a href="mailto:informes@ongrunaruna.com">informes@ongrunaruna.com</a>
+                    </div>
+                </div>
+
+                </div>
+
+            <!-- Mapa -->
+            <div class="mapa">
+                <iframe 
+                src="https://www.google.com/maps?q=-13.53334771388704,-71.90155991291341&hl=es&z=17&output=embed"
+                width="100%"
+                height="420"
+                style="border:0;"
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="strict-origin-when-cross-origin">
+                </iframe>
+            </div>
+
+            </div>
+            </section>
+        </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

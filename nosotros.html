@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros | RUNA2</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-page="nosotros">
+
+    <!-- =================================================================
+         MENÚ DE NAVEGACIÓN (ENLACES A PÁGINAS INDEPENDIENTES)
+         ================================================================= -->
+    <header class="navbar">
+<!-- Contenedor del logotipo en la barra de navegación -->
+        <div class="logo">
+            <!-- Cambiado a href="index.html" para volver siempre a la página principal al hacer clic -->
+            <a href="index.html">
+                <!-- Imagen del logotipo desde la carpeta de imágenes -->
+                <img src="imagenes/logo.png" alt="Logo RUNA2" class="logo-img">
+                <!-- Nombre visible junto al logo -->
+                <span class="logo-text">ONG Runa Runa</span>
+            </a>
+
+            <!-- =========================================================
+                 [ZONA PARA AUMENTAR EN EL FUTURO]
+                 Si en el futuro deseas agregar un subtítulo o insignia junto al logo,
+                 colócalo aquí dentro de <div class="logo">.
+                 ========================================================= -->
+        </div>
+
+        <nav class="nav-links" id="navLinks">
+            <!-- IMPORTANTE: Sin símbolo #, apuntando directo a cada archivo .html -->
+            <a href="index.html" class="nav-item" data-nav="inicio">Inicio</a>
+            <a href="trabajo.html" class="nav-item" data-nav="trabajo">Nuestro trabajo</a>
+            <a href="nosotros.html" class="nav-item" data-nav="nosotros">Nosotros</a>
+            <a href="contactos.html" class="nav-item" data-nav="contactos">Contactos</a>
+
+            <!-- =========================================================
+                 [ZONA PARA AUMENTAR EN EL FUTURO]
+                 Para agregar una nueva página independiente:
+                 <a href="nombre-pagina.html" class="nav-item" data-nav="nombre-pagina">Nombre</a>
+                 ========================================================= -->
+        </nav>
+
+        <!-- Botón de menú para celulares -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </header>
+
+
+
+    <main>
+        <section class="page-section section-dark">
+            <div class="container">
+                <span class="eyebrow">IDENTIDAD</span>
+                <h1>Nosotros</h1>
+                <p class="subtitle">Página base lista para detallar la misión, visión, equipo o historia del proyecto.</p>
+            </div>
+        </section>
+
+        <!-- =============================================================
+             [ZONA PARA AUMENTAR SECCIONES EN ESTA PÁGINA EN EL FUTURO]
+             ============================================================= -->
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

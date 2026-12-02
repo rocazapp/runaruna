@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | ONG Runa Runa</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<!-- Identifica esta página como "inicio" para mantener la línea blanca fija debajo de Inicio -->
+<body data-page="inicio">
+
+    <!-- =================================================================
+         MENÚ DE NAVEGACIÓN (ENLACES A PÁGINAS INDEPENDIENTES)
+         ================================================================= -->
+    <header class="navbar">
+<!-- Contenedor del logotipo en la barra de navegación -->
+        <div class="logo">
+            <!-- Cambiado a href="index.html" para volver siempre a la página principal al hacer clic -->
+            <a href="index.html">
+                <!-- Imagen del logotipo desde la carpeta de imágenes -->
+                <img src="imagenes/logo.png" alt="Logo RUNA2" class="logo-img">
+                <!-- Nombre visible junto al logo -->
+                <span class="logo-text">ONG Runa Runa</span>
+            </a>
+
+            <!-- =========================================================
+                 [ZONA PARA AUMENTAR EN EL FUTURO]
+                 Si en el futuro deseas agregar un subtítulo o insignia junto al logo,
+                 colócalo aquí dentro de <div class="logo">.
+                 ========================================================= -->
+        </div>
+
+        <nav class="nav-links" id="navLinks">
+            <!-- IMPORTANTE: Sin símbolo #, apuntando directo a cada archivo .html -->
+            <a href="index.html" class="nav-item" data-nav="inicio">Inicio</a>
+            <a href="trabajo.html" class="nav-item" data-nav="trabajo">Nuestro trabajo</a>
+            <a href="nosotros.html" class="nav-item" data-nav="nosotros">Nosotros</a>
+            <a href="contactos.html" class="nav-item" data-nav="contactos">Contactos</a>
+
+            <!-- =========================================================
+                 [ZONA PARA AUMENTAR EN EL FUTURO]
+                 Para agregar una nueva página independiente:
+                 <a href="nombre-pagina.html" class="nav-item" data-nav="nombre-pagina">Nombre</a>
+                 ========================================================= -->
+        </nav>
+
+        <!-- Botón de menú para celulares -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </header>
+
+    <!-- =================================================================
+         CONTENIDO EXCLUSIVO DE LA PÁGINA INICIO
+         ================================================================= -->
+    <main>
+        <section class="page-section hero-section">
+            <!-- Video corto en bucle -->
+            <video class="bg-video" autoplay loop muted playsinline>
+                <source src="videos/demo.mp4" type="video/mp4">
+                Tu navegador no soporta videos HTML5.
+            </video>
+
+            <!-- Filtro oscuro para que resalte el texto blanco -->
+            <div class="video-overlay"></div>
+
+            <!-- Texto principal -->
+            <div class="hero-content">
+                <span class="eyebrow">INGENIERÍA & DISEÑO</span>
+                <h1>Construyendo la próxima generación de soluciones</h1>
+                <p>Diseño industrial y tecnología avanzada creada para entornos exigentes. Precisión, funcionalidad y estética en cada detalle.</p>
+                
+                <!-- Este botón también lleva a la página independiente trabajo.html -->
+                <a href="trabajo.html" class="btn-primary">Explorar nuestro trabajo</a>
+            </div>
+        </section>
+
+        <!-- =============================================================
+             NUEVA SECCIÓN EN INICIO: TEXTO SOBRE IMAGEN DE FONDO
+             Se ubica justo debajo de la sección del video (misma página index.html)
+             ============================================================= -->
+        <section class="page-section image-section">
+            <!-- Cambia 'imagenes/fondo-seccion.jpg' por la ruta de tu imagen -->
+            <img src="imagenes/fondo_index1.jpg" alt="Descripción de la imagen de fondo" class="bg-image">
+
+            <!-- Capa oscura encima de la imagen para que el texto se lea con claridad -->
+            <div class="image-overlay"></div>
+
+            <!-- Contenido de texto sobre la imagen -->
+            <div class="section-content">
+                <span class="eyebrow">ENFOQUE INTEGRAL</span>
+                <h2>SABEMOS QUE ES DESARROLLO SOSTENIBLE Y ARMONIOSO PARA CON LA NATURALEZA Y/O PROJIMO.</h2>
+                <p>El desarrollo sostenible, es el desarrollo que satisface las necesidades del presente sin comprometer o afectar la capacidad de consumo de las futuras generaciones, garantizando el equilibrio entre el crecimiento económico, el cuidado de nuestra pachmamita, y el bienestar social. Los objetivos de Desarrollo Sostenible (ODS), son el plan maestro para conseguir un futuro sostenible para todos, se interrelacionan entre sí e incorporan los desafíos globales a los que nos enfrentamos día a día, como son pobreza, desigualdad, clima, degradación ambiental, prosperidad, paz y justicia.</p>
+            </div>
+        </section>
+
+        <!-- =============================================================
+             [ZONA PARA AUMENTAR MÁS SECCIONES EN INICIO EN EL FUTURO]
+             Copia y pega otra <section class="page-section ..."> aquí abajo
+             para seguir sumando bloques integrados en index.html.
+             ============================================================= -->
+                     <section class="page-section image-section">
+            <!-- Cambia 'imagenes/fondo-seccion.jpg' por la ruta de tu imagen -->
+            <img src="imagenes/fondo_index2.jpg" alt="Descripción de la imagen de fondo" class="bg-image">
+
+            <!-- Capa oscura encima de la imagen para que el texto se lea con claridad -->
+            <div class="image-overlay"></div>
+
+            <!-- Contenido de texto sobre la imagen -->
+            <div class="section-content">
+                <span class="eyebrow"></span>
+                <h2>LOS 4 EJES DE RUNARUNA</h2>
+                <p>Cuando se fundó RUNARUNA ONG, sentimos que el legado más importante que nos dejó nuestra cultura Inka, fue su perfecta convivencia en armonía con la Pachamama o Naturaleza, y que esto se consolido en un perfecto Allin Kausay (BUEN VIVIR), así no se sentía la necesidad de violentarla, esto permitió que nuestra Pachamama le muestre a nuestros antepasados muchos de los secretos que hasta ahora se encuentran sin resolver, en los aspectos de construcción, conquista, cosmovisión andina, alimentación etc. En estos tiempos sentimos que se vienen tiempos muy difíciles para todos nuestros hermanos y hermanas de los 4 suyos y es en este contexto que la visión y misión de RUNA RUNA ONG, está basada en cuatro ejes primordiales que promovió el Imperio de los Inkas para el Ser Humano y que son: MEDIO AMBIENTE, AGUA, CRIANZA DE CAMELIDOS, Y AGRICULTURA.
+MEDIO AMBIENTE</p>
+                <p>En ONG RunaRuna tenemos desarrollado un programa que estamos seguros ayudará a segregar y reciclar todos los residuos sólidos, orgánicos e inorgánicos queremos ponerlo al alcance de cualquier municipalidad distrital o provincial de los cuatro suyos, SI NO TENEMOS UNA NATURALEZA LIMPIA Y CUIDADA DIFICILMENTE PODREMOS OBTENER SUS BENEFICIOS.</p>
+                <p>AGUA. - Queremos ayudar a nuestros hermanos a desarrollar con ayuda del sector público y privado la construcción de reservas de agua para el futuro.</p>
+                <p> CRIANZA DE CAMELIDOS SUDAMERICANOS Y CUYES .– Una mayor difusión en la crianza de estas especies, ya que la crianza de camélidos es beneficiosa para nuestra Pachamama por el tipo de pezuña que tienen estos animales oriundos de nuestros andes y, por la forma de arrancar los pastizales sin dañarlos.</p>
+                <p> AGRICULTURA. - Es en la alimentación andina que estamos seguros se encuentra todo lo que el cuerpo humano necesita para su desarrollo tanto físico como espiritual, como parte de este proceso evolutivo sano y consciente queremos recuperar la importancia de consumir alimentos que siguen un proceso de sembrado para beneficio de la humanidad tomando en consideración que estos procesos nos llevaran a tener un cuerpo mente y corazón más sanos. Por ello también consideramos que Mama Coca al tener todos los nutrientes que favorecen al humano deberá ser incluido como parte de nuestra alimentación diaria y consciente.</p>
+              
+            </div>
+        </section>
+
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

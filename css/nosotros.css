@@ -1,0 +1,248 @@
+/* ============================================
+   NOSOTROS – Estilo iCloud limpio y centrado
+   ============================================ */
+
+.nosotros-main {
+  background-color: #ffffff;
+  color: #1d1d1f;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  padding: 120px 0 100px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.nosotros-main *,
+.nosotros-main *::before,
+.nosotros-main *::after {
+  box-sizing: border-box;
+}
+
+/* ---------- HERO ---------- */
+.nosotros-hero {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-visual {
+  width: 220px;
+  height: 220px;
+  margin-bottom: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-image,
+.hero-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.hero-title {
+  font-size: clamp(2.8rem, 6vw, 4.2rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  color: #1d1d1f;
+  margin: 0 0 28px;
+  line-height: 1.05;
+}
+
+.hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1d1d1f;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 12px 28px;
+  border-radius: 980px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+  margin-bottom: 32px;
+}
+
+.hero-btn:hover {
+  background-color: #333336;
+  transform: scale(1.03);
+}
+
+.hero-subtitle {
+  font-size: 1.15rem;
+  line-height: 1.5;
+  color: #1d1d1f;
+  max-width: 480px;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* ---------- DOS TARJETAS ---------- */
+.nosotros-features {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.features-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+
+.feature-card {
+  background: #f5f5f7;
+  border-radius: 28px;
+  padding: 40px 36px 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+}
+
+/* Iconos de la tarjeta 1 */
+.feature-icons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 28px;
+  max-width: 280px;
+}
+
+.icon-circle {
+  width: 48px;
+  height: 48px;
+  background: #ffffff;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* Gráfico de la tarjeta 2 */
+.feature-graphic {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.graphic-main {
+  width: 130px;
+  height: 130px;
+  background: linear-gradient(145deg, #0071e3, #42a1ec);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  box-shadow: 0 12px 28px rgba(0, 113, 227, 0.35);
+}
+
+.graphic-number {
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.graphic-label {
+  font-size: 0.95rem;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.graphic-badge {
+  position: absolute;
+  bottom: 8px;
+  right: 0;
+  background: #ffffff;
+  color: #1d1d1f;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 980px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.feature-text {
+  font-size: 0.98rem;
+  line-height: 1.55;
+  color: #6e6e73;
+  margin: 0;
+  max-width: 340px;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+/* Tablets */
+@media (max-width: 900px) {
+  .features-container {
+    gap: 22px;
+  }
+
+  .feature-card {
+    padding: 32px 28px;
+  }
+}
+
+/* Celulares → todo en vertical */
+@media (max-width: 700px) {
+  .nosotros-main {
+    padding: 110px 0 70px;
+  }
+
+  .nosotros-hero {
+    padding: 0 20px 60px;
+  }
+
+  .hero-visual {
+    width: 180px;
+    height: 180px;
+    margin-bottom: 28px;
+  }
+
+  .hero-title {
+    font-size: 2.6rem;
+    margin-bottom: 22px;
+  }
+
+  .hero-subtitle {
+    font-size: 1.05rem;
+  }
+
+  .features-container {
+    grid-template-columns: 1fr;   /* ← aquí se apilan en vertical */
+    gap: 18px;
+  }
+
+  .feature-card {
+    padding: 32px 24px;
+  }
+
+  .feature-icons {
+    max-width: 240px;
+  }
+}

@@ -1,13 +1,4 @@
 /* Anula el fondo negro global únicamente dentro de esta sección */
-.trabajo-main {
-  background-color: #ffffff !important;
-  color: #1d1d1f;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  padding: 110px 0 80px; /* 110px arriba por si tu navbar es fija (fixed) */
-  width: 100%;
-  overflow-x: hidden;
-  box-sizing: border-box;
-}
 
 .trabajo-main *,
 .trabajo-main *::before,
@@ -38,7 +29,7 @@
   line-height: 1.12;
 }
 
-/* Pista horizontal (evita que se apilen en vertical) */
+/* ===== ESCRITORIO: carrusel centrado ===== */
 .trabajo-main .carousel-track {
   display: flex !important;
   flex-direction: row !important;
@@ -48,27 +39,20 @@
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scroll-behavior: smooth;
-  /* Alinea la primera tarjeta con el título y deja que la última se asome a la derecha */
-  padding-left: max(32px, calc((100vw - 1200px) / 2 + 32px));
-  padding-right: max(32px, calc((100vw - 1200px) / 2 + 32px));
   padding-bottom: 8px;
-  
   scrollbar-width: none;
   -ms-overflow-style: none;
+
+  /* Mismo margen lateral que el título (contenedor de 1200px centrado) */
+  padding-left:  max(32px, calc((100% - 1200px) / 2 + 32px));
+  padding-right: 0;
+  scroll-padding-left: max(32px, calc((100% - 1200px) / 2 + 32px));
 }
 
-.trabajo-main .carousel-track::-webkit-scrollbar {
-  display: none;
-}
-
-/* TODAS LAS TARJETAS CON EL MISMO TAMAÑO EXACTO */
-.trabajo-main .carousel-card {
-  flex: 0 0 480px; /* Ancho fijo idéntico en escritorio */
-  width: 480px;
-  scroll-snap-align: start;
-  display: flex;
-  flex-direction: column;
-  background: transparent;
+/* Espacio al final para que la última tarjeta no quede pegada a la derecha */
+.trabajo-main .carousel-track::after {
+  content: "";
+  flex: 0 0 max(32px, calc((100% - 1200px) / 2 + 32px));
 }
 
 /* Caja con tamaño uniforme para todas las tarjetas */
@@ -85,29 +69,21 @@
   justify-content: center;
 }
 
-/* Caja con tamaño uniforme para todas las tarjetas */
-.trabajo-main .card-image-box {
-  width: 100%;
-  height: 360px;
-  border-radius: 26px;
-  overflow: hidden;
-  background-color: var(--fondo-tarjeta-img); /* Rellena los espacios vacíos si la foto es vertical u horizontal */
-  margin-bottom: 18px;
-  flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
 
 .trabajo-main .carousel-card:hover .card-image-box img {
   transform: scale(1.02);
 }
 
-/* 3. Fondo de la segunda sección (bloque centrado) */
-.trabajo-main .must-haves-section {
-  background-color: var(--fondo-destacado);
-  padding: 96px 24px 80px;
+/* La imagen llena siempre la caja, sin importar su tamaño original */
+.trabajo-main .card-image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;        /* recorta para llenar la caja sin deformar */
+  object-position: center;  /* punto focal de la imagen */
+  display: block;
+  transition: transform 0.4s ease;
 }
+
 
 /* Texto inferior */
 .trabajo-main .card-caption {
@@ -126,6 +102,7 @@
 /* Botones circulares abajo a la derecha */
 .trabajo-main .carousel-controls-wrapper {
   margin-top: 28px;
+  margin-bottom: 10px;
   display: flex;
   justify-content: flex-end;
 }
@@ -165,33 +142,23 @@
 
 /* Adaptación uniforme para tablets y celulares */
 @media (max-width: 768px) {
-  .trabajo-main {
-    padding: 95px 0 60px;
-  }
-  .trabajo-main .carousel-header,
-  .trabajo-main .carousel-controls-wrapper {
-    padding-left: 20px;
-    padding-right: 20px;
-  }
   .trabajo-main .carousel-track {
     padding-left: 20px;
-    padding-right: 20px;
+    padding-right: 0;
+    scroll-padding-left: 20px;
     gap: 16px;
   }
-  .trabajo-main .carousel-card {
-    flex: 0 0 82vw;
-    width: 82vw;
+
+  .trabajo-main .carousel-track::after {
+    content: "";
+    flex: 0 0 20px;   /* 20px a la derecha al llegar a la última tarjeta */
   }
-  .trabajo-main .card-image-box {
-    height: 240px;
-    border-radius: 20px;
+
+  .trabajo-main .carousel-card {
+    flex: 0 0 72vw;
+    width: 72vw;
   }
 }
-
-
-
-
-
 
 /* =================================================================
    SEGUNDA SECCIÓN: BLOQUE DESTACADO CENTRADO
